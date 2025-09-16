@@ -1,0 +1,92 @@
+<!doctype html>
+<html data-version="production-archive-v0.0.68" lang="">
+
+<head>
+    <script>
+        var APP_CONFIG = {
+            // ... INSERT YOUR CONFIGURATION HERE
+        };
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
+    <title data-translate="dating">Dating</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon//favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png" />
+    <link rel="manifest" href="./assets/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="./assets/styles/style.css">
+
+    <script defer src="./assets/scripts/common.js"></script>
+    <!-- UNCOMMENT SCRIPTS BELLOW AND COMMENT LINE ABOVE, IF YOU WANT TO CUSTOMIZE FEATURES-->
+    <!--
+        <script type="module" defer src="./assets/scripts/generateSurvey.js"></script>
+        <script type="module" defer src="./assets/scripts/setRandomVideo.js"></script>
+        <script type="module" defer src="./assets/scripts/autoexit.js"></script>
+        <script type="module" defer src="./assets/scripts/pushScript.js"></script>
+        <script type="module" defer src="./assets/scripts/reverse.js"></script>
+        <script type="module" defer src="./assets/scripts/translateElements.js"></script>
+    -->
+</head>
+
+<body class="body">
+    <div class="content-wrapper">
+        <div class="survey-container">
+            <!-- SURVEY LAYOUT WILL BE INJECTED HERE FROM JAVASCRIPT BASED ON YOUR "survey.jsonc" FILE -->
+        </div>
+    </div>
+
+    <div class="progress">
+        <div class="bar"></div>
+    </div>
+
+    <div class="video-wrapper">
+        <video autoplay muted playsinline loop class="video">
+            <source src="" type="video/mp4" />
+        </video>
+    </div>
+
+    <!-- THIS ELEMENT IS USED AS TEMPLATE FOR SURVEY STEPS  -->
+    <template id="step">
+        <div class="step current">
+            <div class="step__inner">
+                <div class="step__header">
+                    <h1 class="step__title">Title</h1>
+                </div>
+                <div class="step__body">
+                    <p class="step__question">Question</p>
+                </div>
+                <div class="step__footer">
+                    <div class="step__answers">
+                        <!-- ANSWERS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <!-- THIS ELEMENT IS USED AS TEMPLATE FOR SURVEY LEFT ANSWERS  -->
+    <template id="step-answer-left">
+        <a class="btn btn--accent btn--round" href="#">
+            Answer
+        </a>
+    </template>
+
+    <!-- THIS ELEMENT IS USED AS TEMPLATE FOR SURVEY RIGHT ANSWERS  -->
+    <template id="step-answer-right">
+        <a class="btn btn--primary btn--round" href="#">
+            Answer
+        </a>
+    </template>
+
+    <!-- THIS ELEMENT IS USED AS TEMPLATE FOR SURVEY SINGLE ANSWER  -->
+    <template id="step-answer-single">
+        <div class="step__answers step__answers--single">
+            <a class="btn btn--primary" href="#">
+                Answer
+            </a>
+        </div>
+    </template>
+</body>
+
+</html>
